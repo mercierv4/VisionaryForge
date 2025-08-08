@@ -1,0 +1,10 @@
+model:
+  type: resnet50
+  pretrained: true
+training:
+  epochs: 50
+  batch_size: 32
+  lr: 0.001
+data:
+  path: ./data
+  num_classes: 10
